@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "symptom-analyzer",
+      "description": "An icon representing symptom analysis",
+      "imageUrl": "https://images.unsplash.com/photo-1582719471180-aad67c6023c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFsdGglMjBhbmFseXNpc3xlbnwwfHx8fDE3NTg5MDI0MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health analysis"
+    },
+    {
+      "id": "prescription-reader",
+      "description": "An icon representing a prescription reader",
+      "imageUrl": "https://images.unsplash.com/photo-1554224155-cfa08c2a758f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZG9jdW1lbnR8ZW58MHx8fHwxNzU4Nzk4MjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical document"
+    },
+    {
+      "id": "price-tracker",
+      "description": "An icon representing a price tracker",
+      "imageUrl": "https://images.unsplash.com/photo-1696861286643-341a8d7a79e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwaGFybWFjeSUyMG1lZGljaW5lfGVufDB8fHx8MTc1ODkwMjQxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmacy medicine"
+    },
+    {
+      "id": "health-hub",
+      "description": "An icon representing a health hub",
+      "imageUrl": "https://images.unsplash.com/photo-1535914254981-b5012eebbd15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoZWFsdGglMjB3ZWxsbmVzc3xlbnwwfHx8fDE3NTg4NjkzMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health wellness"
+    },
+    {
+      "id": "health-camps",
+      "description": "An icon representing health camps",
+      "imageUrl": "https://images.unsplash.com/photo-1576765607924-3f7b8410a787?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21tdW5pdHklMjBoZWFsdGh8ZW58MHx8fHwxNzU4ODY0MTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community health"
+    },
+    {
+      "id": "doctor-consultation",
+      "description": "A doctor consulting with a patient",
+      "imageUrl": "https://images.unsplash.com/photo-1666214278797-b2cc1b12be76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkb2N0b3IlMjBwYXRpZW50fGVufDB8fHx8MTc1ODgxNjYwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor patient"
+    },
+    {
+      "id": "ai-chat",
+      "description": "An icon representing an AI chatbot",
+      "imageUrl": "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBaSUyMGNoYXRib3R8ZW58MHx8fHwxNzU4OTAxODgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai chatbot"
+    },
+    {
+      "id": "visual-scanner",
+      "description": "An icon representing a visual health scan",
+      "imageUrl": "https://images.unsplash.com/photo-1582719471384-8813c9e68ce8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNjk3OHwwfDF8c2VhcmNofDEwfHxza2luJTIwYW5hbHlzaXN8ZW58MHx8fHwxNjE2NjA2MTEwfA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "skin analysis"
+    }
+  ]
+}
