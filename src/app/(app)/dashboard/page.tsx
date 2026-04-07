@@ -18,6 +18,7 @@ import {
   Mic,
   Activity,
   CalendarCheck,
+  Headphones,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
@@ -31,10 +32,10 @@ const quickActions = [
 ];
 
 const insightsFeatures = [
+  { title: 'Brain Beats', desc: 'Neuro-acoustic focus & calm.', icon: Headphones, href: '/brain-beats', color: 'text-indigo-600', bg: 'bg-indigo-50' },
   { title: 'Visual Scanner', desc: 'Scan skin or oral images.', icon: ScanSearch, href: '/visual-scanner', color: 'text-blue-500', bg: 'bg-blue-50' },
   { title: 'Diet & Nutrition', desc: 'Meal & local diet tips.', icon: Scale, href: '/nutrition-analyzer', color: 'text-emerald-500', bg: 'bg-emerald-50' },
   { title: 'Mental Wellness', desc: 'Emotional AI support.', icon: BrainCircuit, href: '/mental-wellness', color: 'text-indigo-500', bg: 'bg-indigo-50' },
-  { title: 'Drug Prices', desc: 'Local pharmacy rates.', icon: CircleDollarSign, href: '/price-tracker', color: 'text-teal-500', bg: 'bg-teal-50' },
 ];
 
 const communityFeatures = [

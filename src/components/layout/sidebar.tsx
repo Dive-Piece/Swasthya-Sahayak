@@ -17,6 +17,7 @@ import {
   Feather,
   Mic,
   ChevronLeft,
+  Headphones,
 } from 'lucide-react';
 import { Logo } from '../icons/logo';
 import { cn } from '@/lib/utils';
@@ -32,6 +33,7 @@ const navItems = [
   { href: '/prescription-reader', label: 'Prescription Reader', icon: FileScan,       section: 'ai' },
   { href: '/ai-chat',             label: 'AI Health Chat',     icon: MessageSquare,   section: 'ai' },
   { href: '/mental-wellness',     label: 'Mental Wellness',    icon: BrainCircuit,    section: 'ai' },
+  { href: '/brain-beats',         label: 'Brain Beats',        icon: Headphones,      section: 'ai' },
   { href: '/price-tracker',       label: 'Price Tracker',      icon: CircleDollarSign, section: 'resources' },
   { href: '/health-hub',          label: 'Health Hub',         icon: BookHeart,       section: 'resources' },
   { href: '/health-camps',        label: 'Health Camps',       icon: Tent,            section: 'resources' },
